@@ -1,0 +1,43 @@
+.custom-card-hover {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.custom-card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12) !important;
+}
+/* Ginagawa nitong medyo black and white ang litrato kapag not available ang ulam */
+.grayscale-img {
+    filter: grayscale(80%) opacity(60%);
+    transition: filter 0.3s ease;
+}
+
+/* Hover dynamic effects para sa mga grid cards */
+.custom-card-hover {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.custom-card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1) !important;
+}
+/* Custom Gallery Visual Feedback */
+.custom-gallery-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.custom-gallery-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.custom-gallery-card:hover .gallery-overlay {
+    opacity: 1 !important;
+    transition: opacity 0.25s ease-in-out;
+}
+
+.gallery-thumbnail {
+    transition: transform 0.3s ease;
+}
+
+.custom-gallery-card:hover .gallery-thumbnail {
+    transform: scale(1.04);
+}
